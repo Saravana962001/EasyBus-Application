@@ -12,15 +12,17 @@ import { Trip } from '../../models/easybus.models';
   template: `
     <section class="eb-hero">
       <div class="eb-hero-reel" aria-hidden="true">
-        <img src="/assets/images/indian-hero-highway.jpg" alt="" class="eb-hero-slide eb-hero-slide-1" referrerpolicy="no-referrer" />
-        <img src="/assets/images/indian-bus-exterior.jpg" alt="" class="eb-hero-slide eb-hero-slide-2" referrerpolicy="no-referrer" />
-        <img src="/assets/images/indian-bus-interior.jpg" alt="" class="eb-hero-slide eb-hero-slide-3" referrerpolicy="no-referrer" />
+        <img src="/assets/images/easybus-hero-highway.jpg" alt="" class="eb-hero-slide eb-hero-slide-1" referrerpolicy="no-referrer" />
+        <img src="/assets/images/easybus-hero-terminal.jpg" alt="" class="eb-hero-slide eb-hero-slide-2" referrerpolicy="no-referrer" />
+        <img src="/assets/images/easybus-hero-twilight.jpg" alt="" class="eb-hero-slide eb-hero-slide-3" referrerpolicy="no-referrer" />
+        <img src="/assets/images/indian-bus-interior.jpg" alt="" class="eb-hero-slide eb-hero-slide-4" referrerpolicy="no-referrer" />
       </div>
       <div class="eb-hero-speedlines" aria-hidden="true"></div>
       <div class="eb-hero-scrim" aria-hidden="true"></div>
 
       <div class="eb-hero-content">
         <div class="eb-container">
+          <p class="eb-hero-kicker">EasyBus Travel <span aria-hidden="true">&middot;</span> Intercity AC Coaches</p>
           <h1 class="eb-hero-title">Book intercity bus seats in under a minute.</h1>
           <p class="eb-hero-lead">
             Pick exact seats on our 60-seat 2+2 coach maps, get instant SMS confirmation, and download your boarding slip right away.
@@ -119,14 +121,6 @@ import { Trip } from '../../models/easybus.models';
           <div class="eb-stat-item-label">Standard 2+2 coach layout (15 rows)</div>
         </div>
         <div>
-          <div class="eb-stat-item-value">Live Sync</div>
-          <div class="eb-stat-item-label">Server-verified seat availability</div>
-        </div>
-        <div>
-          <div class="eb-stat-item-value">PDF Slip</div>
-          <div class="eb-stat-item-label">Instant downloadable boarding pass</div>
-        </div>
-        <div>
           <div class="eb-stat-item-value">15 min</div>
           <div class="eb-stat-item-label">Automated SMS pickup reminder</div>
         </div>
@@ -203,10 +197,10 @@ import { Trip } from '../../models/easybus.models';
           <div class="col-md-6">
             <div class="eb-card h-100 d-flex flex-column gap-3">
               <div class="eb-media-frame">
-                <img src="/assets/images/indian-bus-exterior.jpg" alt="Modern Indian AC multi-axle luxury coach parked at highway terminal bay" referrerpolicy="no-referrer" />
+                <img src="/assets/images/easybus-hero-terminal.jpg" alt="EasyBus Travel luxury AC multi-axle coach parked at a sunlit Bengaluru terminal bay with passengers boarding" referrerpolicy="no-referrer" />
               </div>
               <div>
-                <h3 class="h5 fw-bold mb-1">Indian Intercity Express Fleet</h3>
+                <h3 class="h5 fw-bold mb-1">EasyBus Travel Express Fleet</h3>
                 <p class="text-muted mb-0">Clean AC multi-axle and executive coaches operating daily across major South and West India highway corridors.</p>
               </div>
             </div>
