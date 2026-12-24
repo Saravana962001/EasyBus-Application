@@ -1,0 +1,6 @@
+{
+  "name": "EasyBus — Online Bus Booking",
+  "description": "Online intercity bus booking platform with live 60-seat selection, downloadable PDF tickets, SMS confirmation tracking, and an admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
